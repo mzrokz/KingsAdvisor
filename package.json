@@ -4,7 +4,9 @@
   "description": "Chess moves advisor",
   "main": "main.js",
   "scripts": {
-    "test": "test"
+    "test": "test",
+    "start": "node src/main.js",
+    "start:ts": "ts-node src/main.ts"
   },
   "repository": {
     "type": "git",
@@ -22,5 +24,10 @@
   "dependencies": {
     "dotenv": "^16.4.5",
     "puppeteer": "^22.6.2"
+  },
+  "devDependencies": {
+    "@types/node": "^24.7.2",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3"
   }
 }
